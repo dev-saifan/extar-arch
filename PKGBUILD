@@ -5,7 +5,7 @@ pkgrel=1
 pkgdesc="A simple, zero-dependency wrapper around tar and zip (like ouch, in Go)"
 arch=('x86_64' 'aarch64')
 url="https://github.com/dev-saifan/extar"
-license=('MIT')
+license=('GPL3')
 depends=('tar' 'zstd')
 optdepends=(
     'libarchive: bsdtar support for seamless .zip handling'
